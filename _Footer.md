@@ -1,0 +1,1 @@
+&copy; Adam Fitzpatrick 2018 empty_sleep is licensed under the GNU version 3 public license for free software
